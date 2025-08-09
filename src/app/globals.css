@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 278 16% 12%;
+    --foreground: 278 10% 90%;
+    --card: 278 16% 15%;
+    --card-foreground: 278 10% 90%;
+    --popover: 278 16% 15%;
+    --popover-foreground: 278 10% 90%;
+    --primary: 282 100% 41.4%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 278 16% 20%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 278 16% 20%;
+    --muted-foreground: 278 10% 60%;
+    --accent: 266 100% 46.5%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 278 16% 20%;
+    --input: 278 16% 25%;
+    --ring: 266 100% 46.5%;
+    --radius: 0.5rem;
+  }
+ 
+  .dark {
+    --background: 278 16% 12%;
+    --foreground: 278 10% 90%;
+    --card: 278 16% 15%;
+    --card-foreground: 278 10% 90%;
+    --popover: 278 16% 15%;
+    --popover-foreground: 278 10% 90%;
+    --primary: 282 100% 41.4%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 278 16% 20%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 278 16% 20%;
+    --muted-foreground: 278 10% 60%;
+    --accent: 266 100% 46.5%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 278 16% 20%;
+    --input: 278 16% 25%;
+    --ring: 266 100% 46.5%;
+  }
+}
+ 
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  html {
+    @apply scroll-smooth;
+  }
+}
+
+@layer utilities {
+  .bg-grid-white\/\[0\.05\] {
+    background-image: linear-gradient(to right, hsl(var(--border) / 0.2) 1px, transparent 1px), linear-gradient(to bottom, hsl(var(--border) / 0.2) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+
+  @keyframes slide-in {
+    from {
+      transform: translateY(20px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+
+  .animate-slide-in {
+    animation: slide-in 0.5s ease-out forwards;
+  }
+}
